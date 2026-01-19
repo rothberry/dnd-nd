@@ -1,0 +1,4 @@
+- Start as a DnD Character creator
+- Have the ability to randomize a character utilizing the DnDAPI
+- Can run fight scenarios and such
+- Can see others characters to create a party
